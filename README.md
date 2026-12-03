@@ -13,4 +13,4 @@ cd pnn.c
 #### Clang
 ```clang main.c -o pnn.exe -O2```
 #### MSVC
-```cl /O2 /TC hello.c```
+```cl /O2 /TC main.c```
